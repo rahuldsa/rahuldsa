@@ -1,187 +1,227 @@
-# 👋 Hi, I'm Rahul Gupta
+\<!-- 🌌 PREMIUM GITHUB PROFILE README -->
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com/?lines=React+JS+Developer;Full+Stack+Developer;Building+Modern+Web+Applications;Backend+%26+API+Development;AI+%26+Automation+Enthusiast&center=true&width=650&height=45&color=00C9FF&vCenter=true&size=22](https://readme-typing-svg.herokuapp.com/?lines=React+JS+Developer;Full+Stack+Developer;Building+Modern+Web+Applications;Backend+%26+API+Development;AI+%26+Automation+Enthusiast\&center=true\&width=650\&height=45\&color=00C9FF\&vCenter=true\&size=22)" />
-\</p>
+\<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=rahuldsa&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=rahuldsa\&label=Profile%20Views\&color=blue\&style=flat)" />
-\</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:164e63,100:06b6d4&text=Rahul%20Gupta&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=React%20JS%20Developer%20%7C%20Software%20Engineer&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:0f172a,50:164e63,100:06b6d4\&text=Rahul%20Gupta\&fontColor=ffffff\&fontSize=55\&fontAlignY=38\&desc=React%20JS%20Developer%20%7C%20Software%20Engineer\&descAlignY=60\&descSize=18)" width="100%" />
 
-\<p align="center">
-&#x20; \<b>React JS Developer at CIPL | Full Stack Developer | Building Modern Digital Experiences\</b>
-\</p>
+\<img src="[https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=React+JS+Developer+%40+CIPL;Building+Modern+Web+Applications;Full+Stack+Development+Enthusiast;Exploring+AI+%26+Automation;Turning+Ideas+Into+Digital+Products](https://readme-typing-svg.herokuapp.com/?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=700\&lines=React+JS+Developer+%40+CIPL;Building+Modern+Web+Applications;Full+Stack+Development+Enthusiast;Exploring+AI+%26+Automation;Turning+Ideas+Into+Digital+Products)" />
 
-\<p align="center">
-&#x20; I build responsive web applications, interactive user interfaces, and scalable digital solutions.
-\</p>
+\<br/>
 
----
+\<a href="[https://github.com/rahuldsa](https://github.com/rahuldsa)">
+\<img src="[https://komarev.com/ghpvc/?username=rahuldsa&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=rahuldsa\&style=for-the-badge\&color=0891b2\&label=PROFILE+VIEWS)" />
+\</a>
 
-# 🚀 About Me
+\<a href="[https://github.com/rahuldsa?tab=followers](https://github.com/rahuldsa?tab=followers)">
+\<img src="[https://img.shields.io/github/followers/rahuldsa?style=for-the-badge&color=0891b2&label=FOLLOWERS](https://img.shields.io/github/followers/rahuldsa?style=for-the-badge\&color=0891b2\&label=FOLLOWERS)" />
+\</a>
 
-I'm **Rahul Gupta**, a software developer from India, currently working as a **React JS Developer at CIPL**.
+\<a href="[https://github.com/rahuldsa](https://github.com/rahuldsa)">
+\<img src="[https://img.shields.io/github/stars/rahuldsa?style=for-the-badge&color=0891b2&label=TOTAL+STARS](https://img.shields.io/github/stars/rahuldsa?style=for-the-badge\&color=0891b2\&label=TOTAL+STARS)" />
+\</a>
 
-I enjoy turning ideas and business requirements into functional, user-friendly web applications with clean UI, maintainable code, and a focus on performance.
-
-💼 Currently working on government digital services, including the **Shram Suvidha Portal**.
-
-💻 My development interests include:
-
-- React-based web applications
-- Responsive UI development
-- REST API integration
-- Full Stack Development
-- Backend systems and databases
-- AI-powered applications
-- Workflow automation
-
-🎓 Full Stack Web Development — Masai School
-🎓 B.Com (Business Analytics) — Delhi University
-
-🌱 Currently exploring modern frontend architecture, backend development, Generative AI, and automation.
+\</div>
 
 ---
 
-# 🧠 Tech Stack
+## `> whoami`
+
+```javascript
+const rahul = {
+    name: "Rahul Gupta",
+    role: "React JS Developer",
+    company: "CIPL",
+    location: "India 🇮🇳",
+    currentProject: "Shram Suvidha Portal",
+    education: [
+        "Full Stack Web Development - Masai School",
+        "B.Com (Business Analytics) - Delhi University"
+    ],
+    interests: [
+        "Frontend Engineering",
+        "Full Stack Development",
+        "Backend & API Development",
+        "Artificial Intelligence",
+        "Workflow Automation"
+    ],
+    motto: "Build. Learn. Ship. Repeat."
+};
+```
+
+Currently working on modern government digital services and building responsive, interactive web experiences using React.js.
+
+I enjoy solving real-world problems through clean code, thoughtful UI design, and practical technology.
+
+---
+
+## `> experience`
+
+### 💼 React JS Developer @ CIPL
+
+\<code>JUNE 2026 — PRESENT\</code>
+
+- Developing React-based frontend applications for government digital services.
+- Working on the Shram Suvidha Portal and its user-facing workflows.
+- Implementing responsive interfaces, forms, validations, and data-driven UI.
+- Translating business requirements into functional web experiences.
+- Working on document handling, PDF interfaces, and usability improvements.
+
+**Focus:** React.js · JavaScript · Frontend Development · Government Digital Services
+
+---
+
+## `> tech_stack`
+
+\<div align="center">
 
 ### Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=javascript,python,html,css](https://skillicons.dev/icons?i=javascript,python,html,css)" />
-\</p>
+\<img src="[https://skillicons.dev/icons?i=javascript,python,html,css&theme=dark](https://skillicons.dev/icons?i=javascript,python,html,css\&theme=dark)" />
 
-### Frontend Development
+### Frontend
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap](https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap)" />
-\</p>
+\<img src="[https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap\&theme=dark)" />
 
-### Backend Development
+### Backend & Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql\&theme=dark)" />
 
-### Databases
+### Developer Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,npm&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,npm\&theme=dark)" />
 
-### Tools & Platforms
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,npm](https://skillicons.dev/icons?i=git,github,vscode,postman,npm)" />
-\</p>
+\</div>
 
 ---
 
-# 💼 Professional Experience
+## `> featured_projects`
 
-### React JS Developer — CIPL
-
-**June 2026 – Present**
-
-- Developing responsive and interactive user interfaces using React.js.
-- Working on government digital service applications and portal workflows.
-- Implementing frontend functionality based on business and technical requirements.
-- Improving UI structure, usability, and component-based development.
-- Working on form validations, data presentation, and document-related interfaces.
-
-**Current Project:** Shram Suvidha Portal
-
----
-
-# 🚀 Featured Projects
+\<table>
+\<tr>
+\<td width="50%">
 
 ### 🏛️ Shram Suvidha Portal
 
-Contributing to React-based frontend development for government digital services, focusing on user workflows, responsive interfaces, form handling, and data presentation.
+Government digital services frontend development with React.
 
-**Tech Stack:** React.js • JavaScript • HTML • CSS
+**Stack:** React · JavaScript · HTML · CSS
 
-### 🌐 Personal Portfolio Website
+\</td>
+\<td width="50%">
 
-A responsive portfolio website showcasing my technical skills, projects, development experience, and professional profile with modern UI design and smooth navigation.
+### 🌐 Personal Portfolio
 
-**Tech Stack:** HTML • CSS • JavaScript
+Modern responsive portfolio showcasing projects, skills, and professional experience.
 
-🔗 [Visit Portfolio](https://rahuldsa.github.io/)
+**Stack:** HTML · CSS · JavaScript
+
+[View Portfolio →](https://rahuldsa.github.io/)
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%">
 
 ### 🛒 Flipkart Clone
 
-An e-commerce frontend featuring product browsing, filtering, and shopping cart functionality.
+E-commerce UI with product browsing, filtering, and cart functionality.
 
-**Tech Stack:** HTML • CSS • JavaScript
+**Stack:** HTML · CSS · JavaScript
+
+\</td>
+\<td width="50%">
 
 ### 💪 Fitness Blender Clone
 
-A responsive fitness and workout platform featuring interactive UI elements and authentication-related functionality.
+Responsive fitness and workout interface with authentication-related features.
 
-**Tech Stack:** HTML • CSS • JavaScript
+**Stack:** HTML · CSS · JavaScript
+
+\</td>
+\</tr>
+
+\<tr>
+\<td colspan="2">
 
 ### 🤖 AI Movie Recommendation System
 
-A movie recommendation application using user preferences, data analysis, and recommendation logic to suggest relevant content.
+Movie recommendation application using user preferences, APIs, and analytical logic.
 
-**Tech Stack:** Python • APIs • Data Analysis
+**Stack:** Python · APIs · Data Analysis
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-# 🤖 AI & Automation
+## `> ai_and_automation`
 
-I'm interested in exploring how AI can make applications smarter and workflows more efficient.
+\<img align="right" src="[https://img.shields.io/badge/AI-Exploring-06b6d4?style=flat-square](https://img.shields.io/badge/AI-Exploring-06b6d4?style=flat-square)" />
 
 - Generative AI & LLM Applications
-- AI-powered Development Workflows
+- AI-Assisted Development
 - Prompt Engineering
 - API Integrations
-- Workflow Automation
-- Data Analysis with Python
 - Intelligent Recommendation Systems
+- Workflow Automation
+- Python Data Analysis
 
 ---
 
-# 📊 GitHub Stats
+## `> github_analytics`
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=rahuldsa&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=rahuldsa\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<div align="center">
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=rahuldsa&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=rahuldsa\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rahuldsa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=rahuldsa\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22D3EE\&icon_color=22D3EE\&text_color=C9D1D9)" />
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rahuldsa&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rahuldsa\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=rahuldsa&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE](https://github-readme-streak-stats.herokuapp.com/?user=rahuldsa\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=22D3EE\&fire=22D3EE\&currStreakLabel=22D3EE)" />
 
----
+\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rahuldsa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=rahuldsa\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22D3EE\&text_color=C9D1D9)" />
 
-# 📈 Contribution Graph
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rahuldsa&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=rahuldsa\&theme=tokyo-night\&hide_border=true)" />
-\</p>
+\</div>
 
 ---
 
-# 🤝 Connect With Me
+## `> contribution_activity`
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/rahulgupta011/](https://www.linkedin.com/in/rahulgupta011/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/rahuldsa](https://github.com/rahuldsa)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://rahuldsa.github.io/](https://rahuldsa.github.io/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-00C9FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00C9FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:rahulgupta26692\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rahuldsa&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=rahuldsa\&bg_color=0D1117\&color=22D3EE\&line=0891B2\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+
+\<img src="[https://raw.githubusercontent.com/rahuldsa/rahuldsa/output/snake.svg](https://raw.githubusercontent.com/rahuldsa/rahuldsa/output/snake.svg)" width="100%" />
+
+\</div>
 
 ---
 
-\<p align="center">
-&#x20; \<b>Building. Learning. Improving. One commit at a time. 🚀\</b>
-\</p>
+## `> connect`
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/rahulgupta011/](https://www.linkedin.com/in/rahulgupta011/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+\</a>
+
+\<a href="[https://rahuldsa.github.io/](https://rahuldsa.github.io/)">
+\<img src="[https://img.shields.io/badge/Portfolio-Explore-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-06b6d4?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+\</a>
+
+\<a href="[https://github.com/rahuldsa](https://github.com/rahuldsa)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" /> \</a>
+
+\<a href="mailto\:rahulgupta26692\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:0f172a&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06b6d4,100:0f172a\&height=100\&section=footer)" width="100%" />
+
+**Building meaningful digital experiences, one commit at a time.** 🚀
+
+\<code>console.log("Thanks for visiting my profile!");\</code>
+
+\</div>
